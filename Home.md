@@ -1,5 +1,6 @@
-Welcome to the grupo-04 wiki!
-
-First diagram
-
-![](https://puu.sh/rrg6Q/2c8a273b90.jpeg)
+# Grupo 4
+## Integrantes:
+- 94511 - Mariano Venesio 
+- 89881 - Pablo Gotuzzo
+- 94804 - Manuel Tejedor
+- 94180 - Francisco Lopez Destain
