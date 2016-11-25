@@ -7,6 +7,9 @@
 - **Reglas** integradas por **condiciones** que se aplican a una **selección** de celdas (grilla, grupos, celdas filtradas por algún valor, etc). Las mismas pueden implicar que un jugador perdió, no perdió ni gano, o gano.
 - **Game Loop** en el cual el jugador ingresa un valor asociado a una celda precedido por un chequeo de las reglas del juego
 
+# Requerimiento adicional
+- **Undo** feature para permitir al usuario deshacer los cambios realizados
+
 De los items enumerados surgen distintas problemáticas a considerar a la hora de plantear la arquitectura del motor a desarrollar:
 
 1. Actualización de una celda a partir del ingreso de un valor por parte del usuario
