@@ -11,6 +11,7 @@
 - Almacenamiento en forma de pila de los **movimientos** realizados por el usuario, para permitir la funcionalidad de **undo** (deshacer)
 - Configuración a través de un archivo json
 
+# Consideraciones
 De los items enumerados surgen distintas problemáticas a considerar a la hora de plantear la arquitectura del motor a desarrollar:
 
 1. Actualización de una celda a partir del ingreso de un valor por parte del usuario
