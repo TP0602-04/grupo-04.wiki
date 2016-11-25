@@ -4,6 +4,9 @@ A continuación las clases mas relevantes que definen la arquitectura del motor
 ![](https://drive.google.com/uc?id=0BxQxAbNFdCVnQ3JCSnhjak1NTjQ)
 
 ## Collectors
+
+![](https://drive.google.com/uc?id=0BxQxAbNFdCVnakZmUW1KNUx3c28)
+
 De **ICollector** se desprenderán las siguientes clases:
 - **AllCollector**: devuelve todas las celdas del board
 - **BlockCollector**: devuelve grupos de N x N celdas, siendo N configurable. Por ejemplo, si N = 3 y el tablero es de 9 x 9 entoces devolverá 9 grupos de 9 celdas cada uno:
