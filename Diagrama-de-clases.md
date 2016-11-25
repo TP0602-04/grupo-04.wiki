@@ -19,3 +19,10 @@ De **ICustomCollector** se desprenderán:
 - **CustomCollector**: devolverá una lista de _referencias_. Entendiéndose por _referencias_ a grupos definidos a la hora de crear el escenario del juego, cada cual con un set de valores asociados. Por ejemplo, en el caso del _Country Road_ devolverá las diferentes zonas (grupos de celdas) junto con el valor que determina la cantidad de veces que el jugador deberá pasar por dicha zona mientras la recorre
 - **CustomValuedCollector**: al collector anterior le agrega un filtro, devolviendo solo aquellas celdas que tienen alguno de los valores seteados a la hora de crearlo.
 
+## Conditions
+Extienden de **ICondition**
+- **FilledCondition**: chequea que todas las celdas recibidas por parámetro tengan un valor asignado (distinto de _NULL_)
+- **GreaterThanCondition**: chequea que todas las celdas que tienen algún valor distinto de _NULL_ sean estrictamente mayores a un valor seteado a la hora de la instanciación
+- **LessserThanCondition**: idem a la anterior, solo que chequea por menor en vez de mayor
+- **LesserThanSlotSize**: chequea que el valor de una celda no supere la cantidad de celdas recibidas por parámetro
+- **MinMatchAtValueDistance**: chequea que la distancia entre dos celdas del mismo valor que comparten ya sea la misma columna o fila sea mayor o igual a dicho valor.
