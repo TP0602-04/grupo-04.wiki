@@ -1,3 +1,8 @@
+![](http://materias.fi.uba.ar/7201/logo_fiuba_alta.jpg)
+
+
+#Materia: [Técnicas de Diseño](http://materias.fi.uba.ar/7510/)
+
 # Grupo 4
 ## Integrantes:
 - 94511 - Mariano Venesio 
