@@ -9,3 +9,7 @@
 - 89881 - Pablo Gotuzzo
 - 94804 - Manuel Tejedor
 - 94180 - Francisco Lopez Destain
+
+## Correctores:
+- Cesar Buffevant
+- Carlos Curotto
