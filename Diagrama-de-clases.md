@@ -20,6 +20,9 @@ De **ICustomCollector** se desprenderán:
 - **CustomValuedCollector**: al collector anterior le agrega un filtro, devolviendo solo aquellas celdas que tienen alguno de los valores seteados a la hora de crearlo
 
 ## Conditions
+
+![](https://drive.google.com/uc?id=0BxQxAbNFdCVnZFZleEdBQmZtNEE)
+
 Implementan a **ICondition**
 - **FilledCondition**: chequea que todas las celdas recibidas por parámetro tengan un valor asignado (distinto de _NULL_)
 - **GreaterThanCondition**: chequea que todas las celdas que tienen algún valor distinto de _NULL_ sean estrictamente mayores a un valor seteado a la hora de la instanciación
