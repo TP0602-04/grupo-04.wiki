@@ -23,7 +23,7 @@ De **ICustomCollector** se desprenderán:
 Implementan a **ICondition**
 - **FilledCondition**: chequea que todas las celdas recibidas por parámetro tengan un valor asignado (distinto de _NULL_)
 - **GreaterThanCondition**: chequea que todas las celdas que tienen algún valor distinto de _NULL_ sean estrictamente mayores a un valor seteado a la hora de la instanciación
-- **LessserThanCondition**: idem a la anterior, solo que chequea por menor en vez de mayor
+- **LesserThanCondition**: idem a la anterior, solo que chequea por menor en vez de mayor
 - **LesserThanSlotSize**: chequea que el valor de una celda no supere la cantidad de celdas recibidas por parámetro
 - **MinMatchAtValueDistance**: chequea que la distancia entre dos celdas del mismo valor que comparten ya sea la misma columna o fila sea mayor o igual a dicho valor
 - **NoBranchedOffCondition**: valida que no hayan ramificaciones, es decir, que todas las celdas que tienen algún valor de los seteados a la hora de crearse, tengan por lo menos 2 "vecinos" dentro de la lista de celdas recibidas por parámetro
